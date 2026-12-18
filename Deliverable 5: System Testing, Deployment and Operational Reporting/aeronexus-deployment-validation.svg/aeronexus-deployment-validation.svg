@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">AeroNexus Deployment and Operational Validation</title>
+  <desc id="desc">A deployment pipeline from local setup and database initialization through Ngrok public access, validation across Hyderabad, Mumbai and Visakhapatnam, and operational reports with exportable audit records.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071629"/><stop offset="1" stop-color="#102c49"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#48e0df"/><stop offset="1" stop-color="#54a9ff"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>text{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#edf7ff}.muted{fill:#9db4ca}.small{font-size:13px;letter-spacing:.25px}.tiny{font-size:11px}.label{font-size:17px;font-weight:700}.title{font-size:40px;font-weight:750;letter-spacing:-1px}.sub{font-size:18px}.card{fill:#102943;stroke:#28506d;stroke-width:1.5}.line{fill:none;stroke:#4cbed6;stroke-width:2}</style>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/><circle cx="1320" cy="110" r="260" fill="#1a6590" opacity=".1"/><circle cx="170" cy="780" r="270" fill="#21c9c1" opacity=".06"/>
+  <text x="70" y="60" class="small" fill="#54e0dd" font-weight="700" letter-spacing="3">AERONEXUS  /  RELEASE &amp; VALIDATION</text>
+  <text x="70" y="113" class="title">Deploy, Validate and Report</text>
+  <text x="70" y="150" class="sub muted">From local initialization to a public Ngrok link, with measurable recovery outcomes</text>
+  <!-- pipeline arrow -->
+  <path d="M300 372H420m-12-9 12 9-12 9M700 372h120m-12-9 12 9-12 9M1100 372h105m-12-9 12 9-12 9" class="line"/>
+  <!-- local setup -->
+  <g transform="translate(70 235)">
+    <rect width="290" height="285" rx="23" class="card"/>
+    <circle cx="145" cy="58" r="31" fill="#173d58"/><path d="M128 48l17-10 17 10v20l-17 10-17-10zM145 38v40m-17-30 17 10 17-10m-34 20 17 10 17-10" fill="none" stroke="#63dce0" stroke-width="2"/>
+    <text x="145" y="121" text-anchor="middle" class="label">Local setup</text>
+    <text x="145" y="152" text-anchor="middle" class="small muted">Python · Flask · dependencies</text>
+    <text x="145" y="177" text-anchor="middle" class="small muted">Secure environment variables</text>
+    <rect x="23" y="204" width="244" height="55" rx="13" fill="#153651"/><text x="145" y="228" text-anchor="middle" class="small" fill="#71dfdc" font-weight="700">Database initialized</text><text x="145" y="247" text-anchor="middle" class="tiny muted">airports · operations · audit tables</text>
+  </g>
+  <!-- ngrok public -->
+  <g transform="translate(430 235)">
+    <rect width="270" height="285" rx="23" class="card"/>
+    <circle cx="135" cy="58" r="31" fill="#173d58"/><path d="M119 51h32a10 10 0 0 1 0 20h-32m10-40h22a10 10 0 0 1 0 20h-22" fill="none" stroke="#63dce0" stroke-width="3" stroke-linecap="round"/>
+    <text x="135" y="121" text-anchor="middle" class="label">Public access</text>
+    <text x="135" y="152" text-anchor="middle" class="small muted">Ngrok secure tunnel</text>
+    <text x="135" y="177" text-anchor="middle" class="tiny muted">Temporary public application URL</text>
+    <rect x="23" y="204" width="224" height="55" rx="13" fill="#153651"/><text x="135" y="228" text-anchor="middle" class="small" fill="#71dfdc" font-weight="700">Reachable web app</text><text x="135" y="247" text-anchor="middle" class="tiny muted">authentication · operator views</text>
+  </g>
+  <!-- validation -->
+  <g transform="translate(830 208)">
+    <rect width="270" height="342" rx="23" fill="#0d2540" stroke="#51d7dc" stroke-width="2" filter="url(#glow)"/>
+    <text x="135" y="36" text-anchor="middle" class="small" fill="#70dfdf" font-weight="700" letter-spacing="1.2">END-TO-END CHECKS</text>
+    <g class="small"><circle cx="32" cy="77" r="9" fill="#174f45"/><path d="M27 77l4 4 7-8" fill="none" stroke="#83e5bd" stroke-width="2"/><text x="53" y="82">Authentication</text>
+      <circle cx="32" cy="119" r="9" fill="#174f45"/><path d="M27 119l4 4 7-8" fill="none" stroke="#83e5bd" stroke-width="2"/><text x="53" y="124">Disruption detection</text>
+      <circle cx="32" cy="161" r="9" fill="#174f45"/><path d="M27 161l4 4 7-8" fill="none" stroke="#83e5bd" stroke-width="2"/><text x="53" y="166">Six-agent execution</text>
+      <circle cx="32" cy="203" r="9" fill="#174f45"/><path d="M27 203l4 4 7-8" fill="none" stroke="#83e5bd" stroke-width="2"/><text x="53" y="208">Recovery plan generation</text>
+      <circle cx="32" cy="245" r="9" fill="#174f45"/><path d="M27 245l4 4 7-8" fill="none" stroke="#83e5bd" stroke-width="2"/><text x="53" y="250">Model fallback handling</text>
+      <circle cx="32" cy="287" r="9" fill="#174f45"/><path d="M27 287l4 4 7-8" fill="none" stroke="#83e5bd" stroke-width="2"/><text x="53" y="292">WhatsApp · QR check-in</text></g>
+      <text x="135" y="323" text-anchor="middle" class="tiny muted">Validate each airport scenario</text>
+  </g>
+  <!-- airports badge -->
+  <g transform="translate(830 578)"><rect width="270" height="82" rx="18" fill="#0b2239" stroke="#2b5875"/><text x="135" y="26" text-anchor="middle" class="tiny" fill="#75dfdf" font-weight="700" letter-spacing="1">THREE AIRPORTS</text><text x="135" y="53" text-anchor="middle" class="label">HYD  ·  BOM  ·  VTZ</text><text x="135" y="71" text-anchor="middle" class="tiny muted">Hyderabad · Mumbai · Visakhapatnam</text></g>
+  <!-- reporting -->
+  <g transform="translate(1215 235)">
+    <rect width="315" height="285" rx="23" class="card"/>
+    <circle cx="157" cy="58" r="31" fill="#173d58"/><path d="M142 39h22l10 10v29h-32zM164 39v12h10M148 60h19m-19 7h19m-19 7h13" fill="none" stroke="#63dce0" stroke-width="2" stroke-linejoin="round"/>
+    <text x="157" y="121" text-anchor="middle" class="label">Operational reporting</text>
+    <text x="157" y="152" text-anchor="middle" class="small muted">Disruptions · recommendations</text>
+    <text x="157" y="177" text-anchor="middle" class="small muted">Outcomes · timestamps · evidence</text>
+    <rect x="23" y="204" width="269" height="55" rx="13" fill="#153651"/><text x="157" y="228" text-anchor="middle" class="small" fill="#71dfdc" font-weight="700">Exportable audit records</text><text x="157" y="247" text-anchor="middle" class="tiny muted">CSV / report for operational review</text>
+  </g>
+  <!-- footer process bands -->
+  <g transform="translate(180 710)">
+    <rect width="1240" height="108" rx="23" fill="#0b2239" stroke="#2b5875" stroke-width="1.5"/>
+    <text x="620" y="34" text-anchor="middle" class="small" fill="#75dfe0" font-weight="700" letter-spacing="1.8">VALIDATE THE FULL RECOVERY LOOP</text>
+    <g text-anchor="middle"><rect x="50" y="55" width="250" height="35" rx="11" fill="#153651"/><text x="175" y="78" class="small">Detect &amp; classify</text><path d="M310 72h38m-8-6 8 6-8 6" class="line"/>
+      <rect x="360" y="55" width="250" height="35" rx="11" fill="#153651"/><text x="485" y="78" class="small">Coordinate &amp; recommend</text><path d="M620 72h38m-8-6 8 6-8 6" class="line"/>
+      <rect x="670" y="55" width="250" height="35" rx="11" fill="#153651"/><text x="795" y="78" class="small">Notify &amp; record</text><path d="M930 72h38m-8-6 8 6-8 6" class="line"/>
+      <rect x="980" y="55" width="210" height="35" rx="11" fill="#164752" stroke="#3fbec2"/><text x="1085" y="78" class="small">Review outcomes</text></g>
+  </g>
+  <text x="800" y="867" text-anchor="middle" class="tiny muted">AERONEXUS  /  DEPLOYMENT · CROSS-AIRPORT VALIDATION · AUDITABLE OPERATIONS</text>
+</svg>
