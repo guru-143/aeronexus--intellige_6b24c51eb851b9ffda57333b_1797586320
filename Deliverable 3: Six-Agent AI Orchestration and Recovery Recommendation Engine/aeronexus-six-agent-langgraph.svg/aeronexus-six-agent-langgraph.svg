@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">AeroNexus Six-Agent LangGraph Workflow</title>
+  <desc id="desc">Five specialised agents use deterministic Python logic and pass structured findings to a Groq powered Resolution Agent. Primary and fallback language models support recovery plan generation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071629"/><stop offset="1" stop-color="#102c49"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#48e0df"/><stop offset="1" stop-color="#54a9ff"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>text{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#edf7ff}.muted{fill:#9db4ca}.small{font-size:13px;letter-spacing:.25px}.tiny{font-size:11px}.label{font-size:16px;font-weight:700}.title{font-size:39px;font-weight:750;letter-spacing:-1px}.sub{font-size:18px}.card{fill:#102943;stroke:#28506d;stroke-width:1.5}.edge{fill:none;stroke:#4cbed6;stroke-width:2}.soft{fill:#153651}</style>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/><circle cx="1320" cy="110" r="255" fill="#1a6590" opacity=".1"/><circle cx="170" cy="760" r="260" fill="#21c9c1" opacity=".06"/>
+  <text x="70" y="59" class="small" fill="#54e0dd" font-weight="700" letter-spacing="3">AERONEXUS  /  MULTI-AGENT RECOVERY</text>
+  <text x="70" y="110" class="title">Six Specialists. One Coordinated Recovery Plan.</text>
+  <text x="70" y="145" class="sub muted">LangGraph passes structured operational findings through a sequential agent workflow</text>
+  <!-- shared state header -->
+  <g transform="translate(315 180)"><rect width="970" height="54" rx="17" fill="#0b2239" stroke="#35738e"/><text x="485" y="23" text-anchor="middle" class="small" fill="#6fe0df" font-weight="700" letter-spacing="1.5">SHARED AgentState</text><text x="485" y="42" text-anchor="middle" class="tiny muted">disruption context · structured findings · missing data · execution status</text></g>
+  <!-- sequential specialist row -->
+  <g transform="translate(65 295)">
+    <g><rect width="235" height="190" rx="20" class="card"/><circle cx="117" cy="45" r="26" fill="#173d58"/><path d="M101 48l16-20 16 20h-9v13h-14V48z" fill="none" stroke="#62d9df" stroke-width="2.2" stroke-linejoin="round"/><text x="117" y="98" text-anchor="middle" class="label">Flight Delay Agent</text><text x="117" y="127" text-anchor="middle" class="small muted">Schedule · telemetry</text><text x="117" y="148" text-anchor="middle" class="small muted">downstream effects</text><text x="117" y="174" text-anchor="middle" class="tiny" fill="#71dfdc">PYTHON RULES</text></g>
+    <path d="M237 95h26m-8-6 8 6-8 6" class="edge"/>
+    <g transform="translate(270)"><rect width="235" height="190" rx="20" class="card"/><circle cx="117" cy="45" r="26" fill="#173d58"/><circle cx="111" cy="40" r="6" fill="none" stroke="#62d9df" stroke-width="2"/><circle cx="124" cy="42" r="5" fill="none" stroke="#62d9df" stroke-width="2"/><path d="M98 59c2-11 22-11 24 0m4-8c7-4 14 0 15 8" fill="none" stroke="#62d9df" stroke-width="2"/><text x="117" y="98" text-anchor="middle" class="label">Passenger Agent</text><text x="117" y="127" text-anchor="middle" class="small muted">Connections · care</text><text x="117" y="148" text-anchor="middle" class="small muted">rebooking options</text><text x="117" y="174" text-anchor="middle" class="tiny" fill="#71dfdc">PYTHON RULES</text></g>
+    <path d="M507 95h26m-8-6 8 6-8 6" class="edge"/>
+    <g transform="translate(540)"><rect width="235" height="190" rx="20" class="card"/><circle cx="117" cy="45" r="26" fill="#173d58"/><path d="M101 54h32M105 53V37h24v16M112 37v-7h10v7" fill="none" stroke="#62d9df" stroke-width="2.2" stroke-linecap="round"/><text x="117" y="98" text-anchor="middle" class="label">Gate Agent</text><text x="117" y="127" text-anchor="middle" class="small muted">Availability · fit</text><text x="117" y="148" text-anchor="middle" class="small muted">schedule conflicts</text><text x="117" y="174" text-anchor="middle" class="tiny" fill="#71dfdc">PYTHON RULES</text></g>
+    <path d="M777 95h26m-8-6 8 6-8 6" class="edge"/>
+    <g transform="translate(810)"><rect width="235" height="190" rx="20" class="card"/><circle cx="117" cy="45" r="26" fill="#173d58"/><path d="M101 35h32v22h-32zM106 30h22v5M109 43h16m-16 6h11" fill="none" stroke="#62d9df" stroke-width="2.2" stroke-linejoin="round"/><text x="117" y="98" text-anchor="middle" class="label">Baggage Agent</text><text x="117" y="127" text-anchor="middle" class="small muted">Tracking · transfer</text><text x="117" y="148" text-anchor="middle" class="small muted">handling needs</text><text x="117" y="174" text-anchor="middle" class="tiny" fill="#71dfdc">PYTHON RULES</text></g>
+    <path d="M1047 95h26m-8-6 8 6-8 6" class="edge"/>
+    <g transform="translate(1080)"><rect width="235" height="190" rx="20" class="card"/><circle cx="117" cy="45" r="26" fill="#173d58"/><path d="M117 27l5 12 13 2-10 8 3 13-11-7-11 7 2-13-9-8 13-2z" fill="none" stroke="#62d9df" stroke-width="2" stroke-linejoin="round"/><text x="117" y="98" text-anchor="middle" class="label">Crew Agent</text><text x="117" y="127" text-anchor="middle" class="small muted">Assignments · duty</text><text x="117" y="148" text-anchor="middle" class="small muted">coverage constraints</text><text x="117" y="174" text-anchor="middle" class="tiny" fill="#71dfdc">PYTHON RULES</text></g>
+  </g>
+  <!-- join into resolution -->
+  <path d="M1450 485v42H800v28" class="edge"/><path d="M800 555v0" class="edge"/>
+  <g transform="translate(500 555)">
+    <rect width="600" height="137" rx="23" fill="#0d2540" stroke="#51d7dc" stroke-width="2.5" filter="url(#glow)"/>
+    <text x="300" y="35" text-anchor="middle" class="small" fill="#58dfe0" font-weight="700" letter-spacing="1.4">SYNTHESIS + PLAN GENERATION</text>
+    <text x="300" y="68" text-anchor="middle" font-size="23" font-weight="750">Resolution Agent</text>
+    <text x="300" y="94" text-anchor="middle" class="small muted">Groq LLM weighs findings and creates prioritised recovery actions</text>
+    <text x="300" y="118" text-anchor="middle" class="tiny" fill="#72dfe0">JSON SCHEMA VALIDATION · EVIDENCE · RISKS · HUMAN REVIEW</text>
+  </g>
+  <!-- model primary fallback -->
+  <path d="M1100 623h65m-10-8 10 8-10 8" class="edge"/>
+  <g transform="translate(1170 544)">
+    <rect width="360" height="158" rx="22" class="card"/><text x="180" y="29" text-anchor="middle" class="small" fill="#75dfe0" font-weight="700" letter-spacing="1.2">MODEL RELIABILITY</text>
+    <rect x="22" y="47" width="145" height="51" rx="13" fill="#164752" stroke="#3fbec2"/><text x="94" y="69" text-anchor="middle" class="label">Primary</text><text x="94" y="88" text-anchor="middle" class="tiny muted">Groq · Llama 3.3</text>
+    <path d="M170 72h18m-6-5 6 5-6 5" class="edge"/>
+    <rect x="193" y="47" width="145" height="51" rx="13" fill="#153651"/><text x="265" y="69" text-anchor="middle" class="label">Fallback</text><text x="265" y="88" text-anchor="middle" class="tiny muted">configured model</text>
+    <text x="180" y="124" text-anchor="middle" class="tiny muted">On rate limit or provider failure</text><text x="180" y="143" text-anchor="middle" class="tiny" fill="#74dfe0">Deterministic plan if models unavailable</text>
+  </g>
+  <!-- footer -->
+  <g transform="translate(295 741)"><rect width="1010" height="83" rx="20" fill="#0b2239" stroke="#2b5875"/><text x="505" y="34" text-anchor="middle" class="label">Deterministic checks first. Generative synthesis with clear safeguards.</text><text x="505" y="60" text-anchor="middle" class="small muted">Each agent contributes traceable findings; the final plan is structured, reviewable and resilient to API failures.</text></g>
+  <text x="800" y="870" text-anchor="middle" class="tiny muted">AERONEXUS  /  LANGGRAPH SEQUENTIAL WORKFLOW · SHARED STATE · MULTI-MODEL RECOVERY</text>
+</svg>
